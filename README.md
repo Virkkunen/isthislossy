@@ -28,7 +28,7 @@ python isthislossy.py "/home/vrkknn/music"
 The script will create a `.csv` file in the current directory with the results of the scan.
 
 ## How it works
-The script grabs a 30 second chunk from the middle of each file and runts a fast Fourier transform to 
+The script grabs a 30 second chunk from the middle of each file and runs a fast Fourier transform to 
 analyse the frequency spectrum and calculates where the signal permanently drops 75dB below the loudest
 peak. If the file has a hard cutoff below 16500Hz, the script will flag it as a potential upscale.
 
